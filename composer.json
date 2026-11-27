@@ -16,18 +16,18 @@
         "source": "http://cgit.drupalcode.org/varbase_editor"
     },
     "require": {
-        "drupal/core": "~11.4.0",
-        "vardot/module-installer-factory": "~1",
-        "drupal/pathologic": "~2",
-        "drupal/ckeditor_bidi": "~5",
-        "drupal/ace_editor": "~2",
-        "drupal/extlink": "~2",
-        "drupal/linkit": "~7",
-        "drupal/editor_advanced_link": "~2.3.0",
-        "drupal/ckeditor_media_embed": "~2",
-        "drupal/anchor_link": "~3",
-        "drupal/token": "~1",
-        "drupal/token_filter": "~2",
-        "drupal/ckeditor5_paste_filter": "~1"
+        "drupal/core": "^11.4 || ^12.0",
+        "vardot/module-installer-factory": "^1",
+        "drupal/pathologic": "^2",
+        "drupal/ckeditor_bidi": "^5",
+        "drupal/ace_editor": "^2",
+        "drupal/extlink": "^2",
+        "drupal/linkit": "^7",
+        "drupal/editor_advanced_link": "^2.3.0",
+        "drupal/ckeditor_media_embed": "^2",
+        "drupal/anchor_link": "^3",
+        "drupal/token": "^1",
+        "drupal/token_filter": "^2",
+        "drupal/ckeditor5_paste_filter": "^1"
     }
 }
